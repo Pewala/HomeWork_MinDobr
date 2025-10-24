@@ -5,7 +5,7 @@ public class LibraryTest {
 
     @Test
     public void test1() {
-        String s = "Книга добавлена в библиотеку";
+        String s = "Книга добавлена в библиотеку!";
         assertEquals(s, "Книга добавлена в библиотеку");
     }
 
